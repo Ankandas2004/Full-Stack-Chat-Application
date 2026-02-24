@@ -3,7 +3,7 @@
 > 🚀 Internship Project @ **Ardent Computech Ltd**  
 > 📌 Domain: **MERN Full Stack Web Development**
 
-**Talkify** is a real-time, one-on-one chat application built using the MERN Stack with seamless real-time messaging powered by **Socket.IO**. The project focuses on providing a clean and interactive user experience with advanced features like theming, media upload, JWT authentication, and cloud storage.
+**Talkify** is a real-time, one-on-one chat application built using the MERN Stack with seamless real-time messaging powered by **Socket.IO**. The project focuses on providing a clean and interactive user experience with advanced features like theming, media upload, JWT authentication and cloud storage.
 
 ---
 
